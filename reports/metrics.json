@@ -1,0 +1,235 @@
+{
+  "profile": "demo",
+  "generated_at_utc": "2026-12-20T14:21:15.176158+00:00",
+  "processed_records": {
+    "sales_rows_ingested_all_batches": 128664,
+    "silver_input_rows_all_batches": 128664,
+    "accepted_silver_transactions_final": 122474,
+    "gold_daily_sales_rows": 200000,
+    "gold_feature_rows": 172000,
+    "series": 1000
+  },
+  "data_quality": {
+    "batch_001": {
+      "accepted_rows": 110040.0,
+      "corrected_rows": 0.0,
+      "duplicate_rows": 1681.0,
+      "missing_values_other_required": 0.0,
+      "missing_values_price": 1121.0,
+      "missing_values_timestamp": 336.0,
+      "quality_check_pass_rate": 1.0,
+      "rejected_rows_quarantined": 2016.0,
+      "superseded_or_stale_rows": 0.0,
+      "total_input_rows": 113737.0
+    },
+    "batch_002": {
+      "accepted_rows": 6841.0,
+      "corrected_rows": 1100.0,
+      "duplicate_rows": 88.0,
+      "missing_values_other_required": 0.0,
+      "missing_values_price": 58.0,
+      "missing_values_timestamp": 18.0,
+      "quality_check_pass_rate": 1.0,
+      "rejected_rows_quarantined": 105.0,
+      "superseded_or_stale_rows": 0.0,
+      "total_input_rows": 7034.0
+    },
+    "batch_003": {
+      "accepted_rows": 7272.0,
+      "corrected_rows": 579.0,
+      "duplicate_rows": 95.0,
+      "missing_values_other_required": 0.0,
+      "missing_values_price": 63.0,
+      "missing_values_timestamp": 19.0,
+      "quality_check_pass_rate": 0.9474,
+      "rejected_rows_quarantined": 410.0,
+      "superseded_or_stale_rows": 116.0,
+      "total_input_rows": 7893.0
+    }
+  },
+  "idempotency": {
+    "checks": 47,
+    "passed": 47,
+    "failed": 0
+  },
+  "model": {
+    "selected_by_frozen_rule": "lightgbm",
+    "accepted_challenger": true,
+    "best_challenger": "lightgbm",
+    "val_wape_baseline": 1.033210332103321,
+    "val_wape_challenger": 0.8264572379577547,
+    "relative_wape_improvement_on_val": 0.20010745897660168,
+    "test": {
+      "seasonal_naive": {
+        "mae": 1.2072857142857143,
+        "rmse": 2.43567239176372,
+        "wape": 1.0486087415082048,
+        "bias": 0.025142857142857144,
+        "rel_bias": 0.02183826038403077
+      },
+      "ridge": {
+        "mae": 0.9690906573174456,
+        "rmse": 1.7133268463229796,
+        "wape": 0.8417203339295989,
+        "bias": 0.03984367515272062,
+        "rel_bias": 0.03460690834370994
+      },
+      "lightgbm": {
+        "mae": 0.9516412835995727,
+        "rmse": 1.6924191723512372,
+        "wape": 0.8265643807050295,
+        "bias": 0.020947762443217277,
+        "rel_bias": 0.01819453883457157
+      }
+    },
+    "val": {
+      "seasonal_naive": {
+        "mae": 1.22,
+        "rmse": 2.484581022454864,
+        "wape": 1.033210332103321,
+        "bias": -0.016142857142857143,
+        "rel_bias": -0.013671284253826145
+      },
+      "ridge": {
+        "mae": 1.0003320593589813,
+        "rmse": 1.8534513340420127,
+        "wape": 0.8471749338228625,
+        "bias": 0.016500375475347915,
+        "rel_bias": 0.013974064282552223
+      },
+      "lightgbm": {
+        "mae": 0.9758689000485459,
+        "rmse": 1.8075369220953588,
+        "wape": 0.8264572379577547,
+        "bias": -0.004439181383579079,
+        "rel_bias": -0.0037595148127824757
+      }
+    },
+    "train_seconds": {
+      "seasonal_naive": 0.0,
+      "ridge": 7.810088456000813,
+      "lightgbm": 25.710177947001284
+    },
+    "test_inference_seconds": {
+      "seasonal_naive": 0.0009986450004362268,
+      "ridge": 0.3517371590005496,
+      "lightgbm": 2.08301329599999
+    },
+    "split_bounds": {
+      "train_end": "2025-05-24",
+      "val_start": "2025-05-25",
+      "val_end": "2025-06-21",
+      "test_start": "2025-06-22",
+      "test_end": "2025-07-19"
+    },
+    "rows": {
+      "train": 784000,
+      "val": 196000,
+      "test": 196000
+    }
+  },
+  "mlflow": {
+    "registered_model_versions": [
+      1,
+      2
+    ],
+    "aliases": {
+      "candidate": 2,
+      "champion": 2
+    },
+    "promotion_v2": {
+      "promoted": true,
+      "reason": "candidate meets rule",
+      "champion_before": 1,
+      "champion_after": 2,
+      "champion_val_wape": 0.8277647645774513,
+      "candidate_val_wape": 0.8264572379577547
+    },
+    "rollback_verified": true
+  },
+  "monitoring": {
+    "shift_experiment": [
+      {
+        "scenario": "none",
+        "demand_multiplier": 1.0,
+        "affected_share": 0.0,
+        "n_alert": 0,
+        "max_psi": 0.008575746497201827,
+        "drift_detected": false,
+        "outcome": "TRUE_NEGATIVE"
+      },
+      {
+        "scenario": "mild",
+        "demand_multiplier": 1.1,
+        "affected_share": 0.3,
+        "n_alert": 0,
+        "max_psi": 0.027913071598218573,
+        "drift_detected": false,
+        "outcome": "MISSED"
+      },
+      {
+        "scenario": "medium",
+        "demand_multiplier": 1.25,
+        "affected_share": 0.3,
+        "n_alert": 0,
+        "max_psi": 0.02774657390025477,
+        "drift_detected": false,
+        "outcome": "MISSED"
+      },
+      {
+        "scenario": "strong",
+        "demand_multiplier": 1.5,
+        "affected_share": 0.3,
+        "n_alert": 0,
+        "max_psi": 0.040694400826094976,
+        "drift_detected": false,
+        "outcome": "MISSED"
+      },
+      {
+        "scenario": "price_hike",
+        "demand_multiplier": 0.8,
+        "affected_share": 0.3,
+        "n_alert": 0,
+        "max_psi": 0.04288776118203091,
+        "drift_detected": false,
+        "outcome": "MISSED"
+      }
+    ],
+    "operational_checks": [
+      {
+        "check": "pipeline_failures",
+        "observed": 1,
+        "threshold": "== 0 unexpected",
+        "status": "ALERT",
+        "detail": "bronze:batch_900_bad_schema"
+      },
+      {
+        "check": "data_freshness_days",
+        "observed": 0,
+        "threshold": "<= 2",
+        "status": "OK",
+        "detail": "latest batch date 2025-07-19, latest event 2025-07-19"
+      },
+      {
+        "check": "missing_predictions",
+        "observed": 0,
+        "threshold": "== 0",
+        "status": "OK",
+        "detail": "scored 7000 of 7000 expected for origin 2025-07-19"
+      },
+      {
+        "check": "prediction_key_uniqueness",
+        "observed": 0,
+        "threshold": "== 0",
+        "status": "OK",
+        "detail": ""
+      }
+    ]
+  },
+  "benchmark": {
+    "total_pipeline_seconds": 549.2793166070005,
+    "incremental_gold_seconds": 22.974727548999,
+    "full_gold_seconds": 20.006942350999452
+  },
+  "evidence_checks_passed": "47/47"
+}

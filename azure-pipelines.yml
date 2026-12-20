@@ -1,0 +1,100 @@
+# Azure DevOps pipeline. NOT EXECUTED in this repository's verification (no Azure DevOps org / Databricks workspace was used).
+# Secrets are NEVER hard-coded: DATABRICKS_HOST / DATABRICKS_TOKEN come from the variable group `retail-databricks-<env>`
+# (optionally linked to Azure Key Vault). See README -> "Secret management".
+trigger:
+  branches:
+    include: [main]
+pr:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  - name: PYTHON_VERSION
+    value: "3.11"
+
+stages:
+  - stage: Test
+    displayName: Lint + tests (local Spark, no cloud)
+    jobs:
+      - job: pytest
+        steps:
+          - task: UsePythonVersion@0
+            inputs:
+              versionSpec: $(PYTHON_VERSION)
+          - task: JavaToolInstaller@0
+            inputs:
+              versionSpec: "17"
+              jdkArchitectureOption: x64
+              jdkSourceOption: PreInstalled
+          - script: |
+              python -m pip install --upgrade pip
+              pip install -r requirements.lock.txt
+              pip install --no-deps -e .
+            displayName: Install locked dependencies
+          - script: ruff check src tests
+            displayName: Lint
+          - script: python scripts/validate_configs.py
+            displayName: Validate configuration files
+          - script: pytest --junitxml=junit.xml
+            displayName: pytest (tiny profile)
+          - task: PublishTestResults@2
+            condition: always()
+            inputs:
+              testResultsFiles: junit.xml
+              testRunTitle: retail-lakehouse
+
+  - stage: DeployDev
+    displayName: Deploy to Databricks DEV (bundle)
+    dependsOn: Test
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    variables:
+      - group: retail-databricks-dev          # defines DATABRICKS_HOST, DATABRICKS_TOKEN (secret)
+    jobs:
+      - deployment: dev
+        environment: retail-dev
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - script: |
+                    curl -fsSL https://raw.githubusercontent.com/databricks/setup-cli/main/install.sh | sh
+                    databricks --version
+                  displayName: Install Databricks CLI
+                - script: |
+                    cd databricks
+                    databricks bundle validate -t dev
+                    databricks bundle deploy -t dev
+                  displayName: Validate and deploy bundle (dev)
+                  env:
+                    DATABRICKS_HOST: $(DATABRICKS_HOST)
+                    DATABRICKS_TOKEN: $(DATABRICKS_TOKEN)
+
+  - stage: DeployProd
+    displayName: Deploy to Databricks PROD (manual approval via environment)
+    dependsOn: DeployDev
+    condition: succeeded()
+    variables:
+      - group: retail-databricks-prod
+    jobs:
+      - deployment: prod
+        environment: retail-prod               # configure an approval check on this environment
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - script: |
+                    curl -fsSL https://raw.githubusercontent.com/databricks/setup-cli/main/install.sh | sh
+                  displayName: Install Databricks CLI
+                - script: |
+                    cd databricks
+                    databricks bundle validate -t prod
+                    databricks bundle deploy -t prod
+                  displayName: Validate and deploy bundle (prod)
+                  env:
+                    DATABRICKS_HOST: $(DATABRICKS_HOST)
+                    DATABRICKS_TOKEN: $(DATABRICKS_TOKEN)

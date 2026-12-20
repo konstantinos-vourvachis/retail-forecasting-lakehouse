@@ -1,0 +1,5 @@
+store_id,state_id,region,store_size_sqm,store_format
+ST001,CA,WEST,800,suburban
+ST002,TX,SOUTH,4000,mall
+ST003,WI,MIDWEST,2500,urban
+ST004,CA,WEST,1500,mall

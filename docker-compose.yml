@@ -1,0 +1,16 @@
+# `docker compose run --rm pipeline` runs the full local experiment; `docker compose up mlflow` serves the MLflow UI.
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./mlflow_store:/app/mlflow_store
+      - ./reports:/app/reports
+    environment:
+      RETAIL_PROFILE: demo
+  mlflow:
+    build: .
+    command: ["mlflow", "ui", "--host", "0.0.0.0", "--port", "5000", "--backend-store-uri", "sqlite:////app/mlflow_store/demo/mlflow.db"]
+    ports: ["5000:5000"]
+    volumes:
+      - ./mlflow_store:/app/mlflow_store

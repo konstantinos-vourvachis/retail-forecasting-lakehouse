@@ -1,0 +1,7 @@
+{
+  "spark_version": {"type": "fixed", "value": "15.4.x-scala2.12"},
+  "node_type_id": {"type": "allowlist", "values": ["Standard_DS3_v2", "Standard_DS4_v2"]},
+  "autotermination_minutes": {"type": "fixed", "value": 20},
+  "num_workers": {"type": "range", "maxValue": 2},
+  "spark_conf.spark.sql.session.timeZone": {"type": "fixed", "value": "UTC"}
+}

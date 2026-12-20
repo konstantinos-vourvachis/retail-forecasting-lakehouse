@@ -1,0 +1,163 @@
+{
+  "registry": {
+    "registered_model": "retail_demand_forecaster",
+    "aliases": {
+      "candidate": 2,
+      "champion": 2
+    },
+    "versions": [
+      {
+        "version": 1,
+        "run_id": "ea693294c27d43eb8688e719532a7564",
+        "status": "READY",
+        "aliases": [],
+        "tags": {
+          "selected_model": "lightgbm",
+          "val_wape": "0.826941",
+          "val_rel_bias": "0.002340",
+          "train_period_end": "2025-05-04",
+          "dataset_features_hash": "-7717220739702644877",
+          "promoted_at_utc": "2026-12-20T14:15:16.547393+00:00"
+        },
+        "source": "file:///home/user/retail-forecasting-lakehouse/mlflow_store/demo/artifacts/ea693294c27d43eb8688e719532a7564/artifacts/model",
+        "run_metrics": {
+          "val_wape": 0.8269406649174864,
+          "val_rel_bias": 0.0023403098790567138,
+          "test_wape": 0.838122688140115
+        },
+        "git_commit_tag": "003286351822e0f22db934bdf01a594d64acdb3c"
+      },
+      {
+        "version": 2,
+        "run_id": "d1c157ee97d54ac5a34f84e6074a3a5a",
+        "status": "READY",
+        "aliases": [],
+        "tags": {
+          "selected_model": "lightgbm",
+          "val_wape": "0.826457",
+          "val_rel_bias": "-0.003760",
+          "train_period_end": "2025-05-24",
+          "dataset_features_hash": "-8975796718374562188",
+          "promoted_at_utc": "2026-12-20T14:20:47.120931+00:00"
+        },
+        "source": "file:///home/user/retail-forecasting-lakehouse/mlflow_store/demo/artifacts/d1c157ee97d54ac5a34f84e6074a3a5a/artifacts/model",
+        "run_metrics": {
+          "val_wape": 0.8264572379577547,
+          "val_rel_bias": -0.0037595148127824757,
+          "test_wape": 0.8265643807050295
+        },
+        "git_commit_tag": "003286351822e0f22db934bdf01a594d64acdb3c"
+      }
+    ]
+  },
+  "promotion_decision_v1": {
+    "candidate_version": 1,
+    "champion_before": null,
+    "evaluated_on": "current validation window",
+    "rule": {
+      "max_wape_regression": 0.0,
+      "max_abs_relative_bias": 0.05
+    },
+    "decided_at_utc": "2026-12-20T14:15:16.547393+00:00",
+    "promoted": true,
+    "reason": "no existing champion",
+    "champion_after": 1
+  },
+  "promotion_decision_v2": {
+    "candidate_version": 2,
+    "champion_before": 1,
+    "evaluated_on": "current validation window",
+    "rule": {
+      "max_wape_regression": 0.0,
+      "max_abs_relative_bias": 0.05
+    },
+    "decided_at_utc": "2026-12-20T14:20:47.120931+00:00",
+    "promoted": true,
+    "champion_val_wape": 0.8277647645774513,
+    "candidate_val_wape": 0.8264572379577547,
+    "champion_val_rel_bias": 0.003859971645174661,
+    "candidate_val_rel_bias": -0.0037595148127824757,
+    "reason": "candidate meets rule",
+    "champion_after": 2
+  },
+  "rollback_test": {
+    "champion_before": 2,
+    "champion_after": 1,
+    "rolled_back_to": 1,
+    "verified_by_loading_alias": true,
+    "sample_rows_scored": 200,
+    "sample_prediction_mean": 0.34393113816536725,
+    "at_utc": "2026-12-20T14:20:52.270736+00:00",
+    "kind": "rollback",
+    "champion_before_drill": 2
+  },
+  "roll_forward_test": {
+    "champion_before": 1,
+    "champion_after": 2,
+    "rolled_back_to": 2,
+    "verified_by_loading_alias": true,
+    "sample_rows_scored": 200,
+    "sample_prediction_mean": 0.34340834760462735,
+    "at_utc": "2026-12-20T14:20:52.361128+00:00"
+  },
+  "benchmark_summaries": {
+    "v1": {
+      "selection": {
+        "frozen_at_utc": "2026-12-20T14:15:10.710304+00:00",
+        "best_challenger": "lightgbm",
+        "selected": "lightgbm",
+        "accepted": true,
+        "criteria": {
+          "min_relative_wape_improvement": 0.03,
+          "max_abs_relative_bias": 0.05
+        },
+        "val_wape_baseline": 1.0390045833461503,
+        "val_wape_challenger": 0.8269406649174864,
+        "relative_wape_improvement": 0.20410296723206425,
+        "val_rel_bias_challenger": 0.0023403098790567138,
+        "decision_basis": "validation only",
+        "val_bounds": {
+          "train_end": "2025-05-04",
+          "val_start": "2025-05-05",
+          "val_end": "2025-06-01"
+        },
+        "selection_sha256": "8274447f99c99b8a5eee4564013d66e6478315b23a0596fd4b16622bbd38d0c1"
+      },
+      "registered": {
+        "name": "retail_demand_forecaster",
+        "version": 1,
+        "run_id": "ea693294c27d43eb8688e719532a7564",
+        "selected_model": "lightgbm"
+      }
+    },
+    "v2": {
+      "selection": {
+        "frozen_at_utc": "2026-12-20T14:20:38.522793+00:00",
+        "best_challenger": "lightgbm",
+        "selected": "lightgbm",
+        "accepted": true,
+        "criteria": {
+          "min_relative_wape_improvement": 0.03,
+          "max_abs_relative_bias": 0.05
+        },
+        "val_wape_baseline": 1.033210332103321,
+        "val_wape_challenger": 0.8264572379577547,
+        "relative_wape_improvement": 0.20010745897660168,
+        "val_rel_bias_challenger": -0.0037595148127824757,
+        "decision_basis": "validation only",
+        "val_bounds": {
+          "train_end": "2025-05-24",
+          "val_start": "2025-05-25",
+          "val_end": "2025-06-21"
+        },
+        "selection_sha256": "a2473656c43e07b38c45d5705d16fe5179fa4e9cdb2b54f38b0a62b028dd0735"
+      },
+      "registered": {
+        "name": "retail_demand_forecaster",
+        "version": 2,
+        "run_id": "d1c157ee97d54ac5a34f84e6074a3a5a",
+        "selected_model": "lightgbm"
+      }
+    }
+  }
+}

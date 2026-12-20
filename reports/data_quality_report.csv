@@ -1,0 +1,138 @@
+run_id,batch_id,run_type,section,check_name,scope,status,observed,threshold,detail
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,total_input_rows,sales_transactions,INFO,113737.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,accepted_rows,sales_transactions,INFO,110040.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,rejected_rows_quarantined,sales_transactions,INFO,2016.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,duplicate_rows,sales_transactions,INFO,1681.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,superseded_or_stale_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,missing_values_price,sales_transactions,INFO,1121.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,missing_values_timestamp,sales_transactions,INFO,336.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,missing_values_other_required,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,corrected_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,INITIAL,summary,quality_check_pass_rate,sales_transactions,INFO,1.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,total_input_rows,sales_transactions,INFO,113737.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,accepted_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,rejected_rows_quarantined,sales_transactions,INFO,2016.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,duplicate_rows,sales_transactions,INFO,111721.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,superseded_or_stale_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,missing_values_price,sales_transactions,INFO,1121.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,missing_values_timestamp,sales_transactions,INFO,336.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,missing_values_other_required,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,corrected_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_001,REPLAY,summary,quality_check_pass_rate,sales_transactions,INFO,1.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,total_input_rows,sales_transactions,INFO,7034.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,accepted_rows,sales_transactions,INFO,6841.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,rejected_rows_quarantined,sales_transactions,INFO,105.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,duplicate_rows,sales_transactions,INFO,88.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,superseded_or_stale_rows,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,missing_values_price,sales_transactions,INFO,58.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,missing_values_timestamp,sales_transactions,INFO,18.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,missing_values_other_required,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,corrected_rows,sales_transactions,INFO,1100.0,,
+exp_20261220T141200_c38556,batch_002,INITIAL,summary,quality_check_pass_rate,sales_transactions,INFO,1.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,total_input_rows,sales_transactions,INFO,7893.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,accepted_rows,sales_transactions,INFO,7272.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,rejected_rows_quarantined,sales_transactions,INFO,410.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,duplicate_rows,sales_transactions,INFO,95.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,superseded_or_stale_rows,sales_transactions,INFO,116.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,missing_values_price,sales_transactions,INFO,63.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,missing_values_timestamp,sales_transactions,INFO,19.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,missing_values_other_required,sales_transactions,INFO,0.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,corrected_rows,sales_transactions,INFO,579.0,,
+exp_20261220T141200_c38556,batch_003,INITIAL,summary,quality_check_pass_rate,sales_transactions,INFO,0.9474,,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,reconciliation_balanced,sales_transactions,PASS,0.0,== 0,sum(categories)=113737 input=113737
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,required_fields_present,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,valid_date_range,silver.sales_transactions,PASS,0.0,== 0,"range [2020-01-01, 2025-06-29]"
+exp_20261220T141200_c38556,batch_001,INITIAL,check,quantity_within_bounds,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,referential_integrity_product_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,referential_integrity_store_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,duplicate_transaction_rate,batch,PASS,0.014779711087860591,<= 0.05,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,quarantine_rate,batch,PASS,0.017725102649093962,<= 0.05,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,missing_price_rate,batch,PASS,0.009856071463112268,<= 0.03,imputed from as-of shelf price
+exp_20261220T141200_c38556,batch_001,INITIAL,check,outlier_rate,batch,PASS,0.0009847279249496645,<= 0.005,quantity > 200
+exp_20261220T141200_c38556,batch_001,INITIAL,check,schema_changes,bronze,PASS,0.0,== 0,[]
+exp_20261220T141200_c38556,batch_001,INITIAL,check,data_freshness_days,silver.sales_transactions,PASS,0.0,<= 2,"max event date 2025-06-29, batch date 2025-06-29"
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.stores,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.products,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.calendar,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.prices,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.promotions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,INITIAL,check,primary_key_unique,silver.inventory_snapshots,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.features_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.training_labels,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.inventory_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.price_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,nonnegative_units,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,dense_grid_complete,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,reconciliation_balanced,sales_transactions,PASS,0.0,== 0,sum(categories)=113737 input=113737
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,required_fields_present,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,valid_date_range,silver.sales_transactions,PASS,0.0,== 0,"range [2020-01-01, 2025-06-29]"
+exp_20261220T141200_c38556,batch_001,REPLAY,check,quantity_within_bounds,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,referential_integrity_product_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,referential_integrity_store_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,duplicate_transaction_rate,batch,SKIPPED,,n/a,replay run: all rows are expected duplicates
+exp_20261220T141200_c38556,batch_001,REPLAY,check,quarantine_rate,batch,SKIPPED,,n/a,replay run: all rows are expected duplicates
+exp_20261220T141200_c38556,batch_001,REPLAY,check,missing_price_rate,batch,SKIPPED,,n/a,replay run: all rows are expected duplicates
+exp_20261220T141200_c38556,batch_001,REPLAY,check,outlier_rate,batch,SKIPPED,,n/a,replay run: all rows are expected duplicates
+exp_20261220T141200_c38556,batch_001,REPLAY,check,schema_changes,bronze,PASS,0.0,== 0,[]
+exp_20261220T141200_c38556,batch_001,REPLAY,check,data_freshness_days,silver.sales_transactions,PASS,0.0,<= 2,"max event date 2025-06-29, batch date 2025-06-29"
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.stores,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.products,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.calendar,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.prices,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.promotions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_001,REPLAY,check,primary_key_unique,silver.inventory_snapshots,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,reconciliation_balanced,sales_transactions,PASS,0.0,== 0,sum(categories)=7034 input=7034
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,required_fields_present,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,valid_date_range,silver.sales_transactions,PASS,0.0,== 0,"range [2020-01-01, 2025-07-09]"
+exp_20261220T141200_c38556,batch_002,INITIAL,check,quantity_within_bounds,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,referential_integrity_product_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,referential_integrity_store_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,duplicate_transaction_rate,batch,PASS,0.012510662496445835,<= 0.05,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,quarantine_rate,batch,PASS,0.014927495024168326,<= 0.05,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,missing_price_rate,batch,PASS,0.008245663918112028,<= 0.03,imputed from as-of shelf price
+exp_20261220T141200_c38556,batch_002,INITIAL,check,outlier_rate,batch,PASS,0.0008529997156667614,<= 0.005,quantity > 200
+exp_20261220T141200_c38556,batch_002,INITIAL,check,schema_changes,bronze,PASS,0.0,== 0,[]
+exp_20261220T141200_c38556,batch_002,INITIAL,check,data_freshness_days,silver.sales_transactions,PASS,0.0,<= 2,"max event date 2025-07-09, batch date 2025-07-09"
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.stores,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.products,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.calendar,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.prices,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.promotions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_002,INITIAL,check,primary_key_unique,silver.inventory_snapshots,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.features_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.training_labels,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.inventory_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.price_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,nonnegative_units,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,dense_grid_complete,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,reconciliation_balanced,sales_transactions,PASS,0.0,== 0,sum(categories)=7893 input=7893
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,required_fields_present,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,valid_date_range,silver.sales_transactions,PASS,0.0,== 0,"range [2020-01-01, 2025-07-19]"
+exp_20261220T141200_c38556,batch_003,INITIAL,check,quantity_within_bounds,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,referential_integrity_product_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,referential_integrity_store_id,silver.sales_transactions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,duplicate_transaction_rate,batch,PASS,0.012035981249208159,<= 0.05,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,quarantine_rate,batch,FAIL,0.05194476118079311,<= 0.05,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,missing_price_rate,batch,PASS,0.00798175598631699,<= 0.03,imputed from as-of shelf price
+exp_20261220T141200_c38556,batch_003,INITIAL,check,outlier_rate,batch,PASS,0.0007601672367920942,<= 0.005,quantity > 200
+exp_20261220T141200_c38556,batch_003,INITIAL,check,schema_changes,bronze,PASS,0.0,== 0,[]
+exp_20261220T141200_c38556,batch_003,INITIAL,check,data_freshness_days,silver.sales_transactions,PASS,0.0,<= 2,"max event date 2025-07-19, batch date 2025-07-19"
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.stores,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.products,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.calendar,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.prices,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.promotions,PASS,0.0,== 0,
+exp_20261220T141200_c38556,batch_003,INITIAL,check,primary_key_unique,silver.inventory_snapshots,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.features_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.training_labels,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.inventory_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,primary_key_unique,gold.price_daily,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,nonnegative_units,gold.daily_sales,PASS,0.0,== 0,
+exp_20261220T141200_c38556,gold@exp_20261220T141200_c38556,GOLD,check,dense_grid_complete,gold.daily_sales,PASS,0.0,== 0,

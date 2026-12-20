@@ -1,0 +1,37 @@
+# Databricks Asset Bundle. UNTESTED against a real workspace (no workspace was available).
+# Validate/deploy:  cd databricks && databricks bundle validate -t dev && databricks bundle deploy -t dev
+bundle:
+  name: retail-forecasting-lakehouse
+
+include:
+  - jobs/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog catalog for this target
+    default: retail_dev
+  git_url:
+    default: https://github.com/kvourva/retail-forecasting-lakehouse
+  profile:
+    description: configs/<profile>.yml to load
+    default: dev
+
+targets:
+  dev:
+    mode: development
+    default: true
+    variables:
+      catalog: retail_dev
+      profile: dev
+    workspace:
+      host: ${DATABRICKS_HOST}        # injected from the environment / CI secret store - never committed
+  prod:
+    mode: production
+    variables:
+      catalog: retail_prod
+      profile: prod
+    workspace:
+      host: ${DATABRICKS_HOST}
+      root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
+    run_as:
+      service_principal_name: ${DATABRICKS_SERVICE_PRINCIPAL_ID}   # application id from the secret store

@@ -1,0 +1,9 @@
+# Used by CI and the integration tests: small but still >= 180 days of history.
+profile: tiny
+dataset: {n_stores: 4, n_products: 20}
+spark: {master: "local[2]", driver_memory: 2g, shuffle_partitions: 4}
+training:
+  lightgbm_grid:
+    - {objective: poisson, num_leaves: 15, learning_rate: 0.08, n_estimators: 120, min_child_samples: 20}
+  ridge_alphas: [10.0]
+paths: {reports_dir: data/run_reports/tiny}

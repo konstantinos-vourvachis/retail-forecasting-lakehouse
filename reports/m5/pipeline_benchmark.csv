@@ -1,0 +1,43 @@
+profile,stores,products,series,event_days,stage,batch_id,records_in,seconds,records_per_second,detail
+m5,10,100,900,200,generate_data,,323279.0,6.842,47249.2,
+m5,10,100,900,200,bronze_ingest,batch_001,308060.0,25.0452,12300.1,
+m5,10,100,900,200,silver_transform,batch_001,283243.0,33.3485,8493.4,
+m5,10,100,900,200,gold_initial_build,,162000.0,18.1129,8943.9,"{""mode"": ""full"", ""refresh_from"": ""2015-11-05"", ""noop"": false}"
+m5,10,100,900,200,gold_daily_sales,gold_initial_build,162000.0,1.7483,92660.3,
+m5,10,100,900,200,gold_inventory_price_promo,gold_initial_build,162000.0,2.3296,69539.9,
+m5,10,100,900,200,gold_features,gold_initial_build,162000.0,6.5458,24748.8,
+m5,10,100,900,200,gold_labels,gold_initial_build,162000.0,1.0448,155057.2,
+m5,10,100,900,200,gold_reports,gold_initial_build,162000.0,2.2989,70469.8,
+m5,10,100,900,200,model_training,batch_001,579600.0,67.2339,8620.7,
+m5,10,100,900,200,batch_inference,batch_001,6300.0,3.0506,2065.2,
+m5,10,100,900,200,silver_replay,batch_001,283243.0,22.6031,12531.2,
+m5,10,100,900,200,gold_after_replay,,,1.0819,,"{""mode"": ""incremental"", ""refresh_from"": null, ""noop"": true}"
+m5,10,100,900,200,bronze_ingest,batch_002,19729.0,8.1177,2430.4,
+m5,10,100,900,200,silver_transform,batch_002,18829.0,17.5115,1075.2,
+m5,10,100,900,200,gold_incremental_batch_002,,171000.0,20.2343,8451.0,"{""mode"": ""incremental"", ""refresh_from"": ""2015-11-05"", ""noop"": false}"
+m5,10,100,900,200,gold_daily_sales,gold_incremental_batch_002,171000.0,1.8136,94287.4,
+m5,10,100,900,200,gold_inventory_price_promo,gold_incremental_batch_002,171000.0,1.7689,96668.3,
+m5,10,100,900,200,gold_features,gold_incremental_batch_002,171000.0,5.9244,28863.7,
+m5,10,100,900,200,gold_labels,gold_incremental_batch_002,171000.0,1.1542,148149.5,
+m5,10,100,900,200,gold_reports,gold_incremental_batch_002,171000.0,3.3919,50414.1,
+m5,10,100,900,200,batch_inference,batch_002,6300.0,3.1794,1981.5,
+m5,10,100,900,200,bronze_ingest,batch_003,23007.0,9.5488,2409.4,
+m5,10,100,900,200,silver_transform,batch_003,21207.0,18.3825,1153.6,
+m5,10,100,900,200,gold_incremental_batch_003,,180000.0,19.0095,9468.9,
+m5,10,100,900,200,gold_daily_sales,gold_incremental_batch_003,180000.0,2.0451,88014.5,
+m5,10,100,900,200,gold_inventory_price_promo,gold_incremental_batch_003,180000.0,2.0676,87056.0,
+m5,10,100,900,200,gold_features,gold_incremental_batch_003,180000.0,5.6248,32001.3,
+m5,10,100,900,200,gold_labels,gold_incremental_batch_003,180000.0,1.4043,128173.6,
+m5,10,100,900,200,gold_reports,gold_incremental_batch_003,180000.0,2.8231,63758.9,
+m5,10,100,900,200,gold_full_refresh_after_batch_003,gold_full_refresh,180000.0,16.2368,11085.9,
+m5,10,100,900,200,model_training,batch_003,705600.0,74.2065,9508.6,
+m5,10,100,900,200,batch_inference,batch_003,6300.0,2.7914,2256.9,
+m5,10,100,900,200,monitoring,,12600.0,6.6622,1891.3,
+m5,10,100,900,200,pipeline_total_runtime,,323279.0,475.265,680.2,"whole experiment incl. data generation, training x2, monitoring"
+m5,10,100,900,200,gold_incremental_vs_full_ratio,batch_003,,,,incremental 19.01s vs full 16.24s (identical output verified)
+m5,10,100,900,200,storage_bytes_bronze,,,,51083749.0,51.08 MB
+m5,10,100,900,200,storage_bytes_silver,,,,15679964.0,15.68 MB
+m5,10,100,900,200,storage_bytes_gold,,,,26035363.0,26.04 MB
+m5,10,100,900,200,storage_bytes_ops,,,,95561575.0,95.56 MB
+m5,10,100,900,200,storage_bytes_raw_csv,,,,26018908.0,26.02 MB
+m5,10,100,900,200,storage_bytes_mlflow_store,,,,6861914.0,6.86 MB

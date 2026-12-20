@@ -1,0 +1,10 @@
+# Real M5 Forecasting Accuracy data (Walmart, CC BY 4.0) subset + injected synthetic defects.
+profile: m5
+dataset:
+  source: m5
+  m5_dir: data/external/m5
+  m5_stores: [CA_1, CA_2, TX_1]
+  m5_items_per_store: 300
+  m5_last_days: 200
+paths: {reports_dir: reports/m5}
+silver: {valid_date_min: "2015-01-01"}   # M5 history is 2015-16; base.yml's 2020 floor would quarantine every row

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retail-forecasting-lakehouse"
+version = "1.0.0"
+description = "End-to-end retail demand forecasting lakehouse: PySpark, Delta Lake, MLflow"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = { text = "MIT" }
+dependencies = [
+  "pyspark==3.5.3",
+  "delta-spark==3.2.1",
+  "mlflow==2.17.2",
+  "sqlalchemy>=2.0,<2.1",
+  "alembic<1.15",
+  "pandas>=2.1,<2.3",
+  "numpy>=1.26,<2",
+  "scipy>=1.11,<1.14",
+  "scikit-learn>=1.4,<1.6",
+  "lightgbm>=4.3,<5",
+  "pyarrow>=14,<18",
+  "matplotlib>=3.8,<4",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.setuptools.package-dir]
+src = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+pythonpath = ["."]
+markers = ["slow: end-to-end tests that run the full Spark pipeline"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501", "B008", "E702"]

@@ -1,0 +1,101 @@
+# Base configuration. Profile files (configs/<profile>.yml) are deep-merged on top.
+project: retail_lakehouse
+profile: base
+
+paths:                      # relative paths resolve against the repo root (or RETAIL_DATA_ROOT)
+  raw_root: data/raw
+  lakehouse_root: data/lakehouse
+  mlflow_root: mlflow_store
+  reports_dir: reports
+
+storage:
+  mode: path                # path = local Delta paths | unity_catalog = catalog.schema.table (UNTESTED)
+  catalog: retail           # only used when mode == unity_catalog
+
+spark:
+  master: "local[4]"
+  driver_memory: 4g
+  shuffle_partitions: 8
+
+dataset:
+  source: synthetic         # synthetic | m5
+  seed: 42
+  start_date: "2025-01-01"
+  n_stores: 10
+  n_products: 100
+  batches:                  # event-time days delivered by each batch
+    - {id: batch_001, days: 180}
+    - {id: batch_002, days: 10}
+    - {id: batch_003, days: 10}
+  defects:                  # fraction of each batch's clean rows turned into the named defect
+    duplicate: 0.015
+    invalid_product: 0.005
+    invalid_store: 0.004
+    negative_quantity: 0.004
+    missing_timestamp: 0.003
+    future_timestamp: 0.001
+    outlier_quantity: 0.001
+    missing_price: 0.010
+  corrections: {batch_002: 0.010, batch_003: 0.005}   # fraction of earlier accepted rows re-sent with revision+1
+  stale_resend_rate: 0.001                            # batch_003: old revision of a corrected row re-sent
+  late_arrival_rate: 0.03                             # of days within `late_window_days` before batch_002's end
+  late_window_days: 25
+  too_late_rate: 0.003                                # rows older than max_lateness_days, delivered in batch_003
+
+silver:
+  max_lateness_days: 30
+  max_quantity: 200            # hard cap; above -> quarantine OUTLIER_QUANTITY
+  valid_date_min: "2020-01-01"
+
+features:
+  lookback_days: 28            # longest lag/window; also the incremental recompute context
+  min_history_days: 28
+  horizon: 7
+
+training:
+  horizon: 7
+  val_days: 28                 # chronological split by TARGET date
+  test_days: 28
+  seed: 42
+  ridge_alphas: [1.0, 10.0, 100.0]
+  lightgbm_grid:
+    - {objective: regression, num_leaves: 31, learning_rate: 0.05, n_estimators: 400, min_child_samples: 40}
+    - {objective: poisson,    num_leaves: 31, learning_rate: 0.05, n_estimators: 400, min_child_samples: 40}
+    - {objective: poisson,    num_leaves: 63, learning_rate: 0.03, n_estimators: 600, min_child_samples: 80}
+  early_stopping_rounds: 30
+  acceptance:                  # challenger replaces baseline only if BOTH hold on VALIDATION
+    min_relative_wape_improvement: 0.03
+    max_abs_relative_bias: 0.05
+  promotion:                   # candidate registry version replaces champion only if
+    max_wape_regression: 0.0   # candidate_val_wape <= champion_val_wape * (1 + x)
+    max_abs_relative_bias: 0.05
+
+mlflow:
+  experiment: retail-demand-forecasting
+  model_name: retail_demand_forecaster
+  champion_alias: champion
+  candidate_alias: candidate
+
+monitoring:
+  psi_alert: 0.20
+  psi_warn: 0.10
+  ks_pvalue: 0.01
+  min_features_alert: 2          # data-drift alert if >= this many features exceed psi_alert
+  bias_alert: 0.10               # |relative bias| of realised forecasts
+  wape_degradation_alert: 0.25   # realised WAPE worse than validation WAPE by this fraction
+  freshness_max_lag_days: 2
+  missing_prediction_alert: 0.0
+  reference_days: 28
+  current_days: 14
+  shift_scenarios:               # controlled distribution shift: multiplier on demand of affected series
+    - {name: none,   demand_multiplier: 1.0,  affected_share: 0.0}
+    - {name: mild,   demand_multiplier: 1.10, affected_share: 0.30}
+    - {name: medium, demand_multiplier: 1.25, affected_share: 0.30}
+    - {name: strong, demand_multiplier: 1.50, affected_share: 0.30}
+    - {name: price_hike, demand_multiplier: 0.80, affected_share: 0.30, price_multiplier: 1.20}
+
+quality:
+  max_duplicate_rate: 0.05
+  max_quarantine_rate: 0.05
+  max_missing_price_rate: 0.03
+  max_outlier_rate: 0.005

@@ -1,0 +1,150 @@
+{
+  "run_id": "exp_20261220T142643_007210",
+  "profile": "m5",
+  "generated_at_utc": "2026-12-20T14:34:44.022399+00:00",
+  "config_sha256": "e321d5453434a4a9aa2084783ed7bbfdfa4e154333b0849e84592d41ac057ac7",
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cpu_count": 4,
+    "memory_total": "15.7 GiB",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "pyspark": "3.5.3",
+    "delta_spark": "3.2.1",
+    "mlflow": "2.17.2",
+    "lightgbm": "4.7.0",
+    "scikit_learn": "1.5.2",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "git_commit": "003286351822e0f22db934bdf01a594d64acdb3c",
+    "git_dirty": false,
+    "git_branch": "claude/friendly-dijkstra-88abyo",
+    "spark_conf": {
+      "master": "local[4]",
+      "shuffle_partitions": 8,
+      "driver_memory": "4g"
+    }
+  },
+  "dataset": {
+    "source": "m5",
+    "seed": 42,
+    "stores": 10,
+    "products": 100,
+    "batches": [
+      {
+        "id": "batch_001",
+        "days": 180
+      },
+      {
+        "id": "batch_002",
+        "days": 10
+      },
+      {
+        "id": "batch_003",
+        "days": 10
+      }
+    ],
+    "generation_manifest": {
+      "schema_version": "1",
+      "source": "m5",
+      "seed": 42,
+      "batches": {
+        "batch_001": {
+          "batch_date": "2016-05-02",
+          "sales_rows": 283243,
+          "expected_categories": {
+            "ACCEPTED_CORRECTION": 0,
+            "STALE_REVISION": 0,
+            "ACCEPTED_NEW": 274035,
+            "DUPLICATE_IN_BATCH": 4186,
+            "QUARANTINED_TOO_LATE": 0,
+            "QUARANTINED_INVALID_PRODUCT": 1395,
+            "QUARANTINED_INVALID_STORE": 1116,
+            "QUARANTINED_NEGATIVE_QUANTITY": 1116,
+            "QUARANTINED_MISSING_TIMESTAMP": 837,
+            "QUARANTINED_INVALID_TIMESTAMP_RANGE": 279,
+            "QUARANTINED_OUTLIER_QUANTITY": 279,
+            "DUPLICATE_REPLAY": 0
+          },
+          "missing_price_rows": 2791,
+          "late_flagged_rows": 0,
+          "prior_watermark_day_idx": -1,
+          "input_rows": 283243
+        },
+        "batch_002": {
+          "batch_date": "2016-05-12",
+          "sales_rows": 18829,
+          "expected_categories": {
+            "ACCEPTED_CORRECTION": 2740,
+            "STALE_REVISION": 0,
+            "ACCEPTED_NEW": 15566,
+            "DUPLICATE_IN_BATCH": 238,
+            "QUARANTINED_TOO_LATE": 0,
+            "QUARANTINED_INVALID_PRODUCT": 79,
+            "QUARANTINED_INVALID_STORE": 63,
+            "QUARANTINED_NEGATIVE_QUANTITY": 63,
+            "QUARANTINED_MISSING_TIMESTAMP": 48,
+            "QUARANTINED_INVALID_TIMESTAMP_RANGE": 16,
+            "QUARANTINED_OUTLIER_QUANTITY": 16,
+            "DUPLICATE_REPLAY": 0
+          },
+          "missing_price_rows": 159,
+          "late_flagged_rows": 0,
+          "prior_watermark_day_idx": 179,
+          "input_rows": 18829
+        },
+        "batch_003": {
+          "batch_date": "2016-05-22",
+          "sales_rows": 21207,
+          "expected_categories": {
+            "ACCEPTED_CORRECTION": 1448,
+            "STALE_REVISION": 290,
+            "ACCEPTED_NEW": 18166,
+            "DUPLICATE_IN_BATCH": 259,
+            "QUARANTINED_TOO_LATE": 734,
+            "QUARANTINED_INVALID_PRODUCT": 86,
+            "QUARANTINED_INVALID_STORE": 69,
+            "QUARANTINED_NEGATIVE_QUANTITY": 69,
+            "QUARANTINED_MISSING_TIMESTAMP": 52,
+            "QUARANTINED_INVALID_TIMESTAMP_RANGE": 17,
+            "QUARANTINED_OUTLIER_QUANTITY": 17,
+            "DUPLICATE_REPLAY": 0
+          },
+          "missing_price_rows": 172,
+          "late_flagged_rows": 1183,
+          "prior_watermark_day_idx": 189,
+          "input_rows": 21207
+        }
+      },
+      "ground_truth_rows": 307767,
+      "total_sales_rows_all_batches": 323279
+    }
+  },
+  "delta_versions": {
+    "bronze.sales_transactions": 2,
+    "silver.sales_transactions": 2,
+    "silver.quarantine_sales": 2,
+    "gold.daily_sales": 3,
+    "gold.features_daily": 3,
+    "gold.predictions": 4
+  },
+  "mlflow": {
+    "tracking_store": "sqlite (local)",
+    "registered_model": "retail_demand_forecaster",
+    "aliases": {
+      "candidate": 2,
+      "champion": 2
+    },
+    "benchmark_run_ids": {
+      "v1": "29bbbbcb55e949a0a4959d2ef19cdbf7",
+      "v2": "b89e77ac8fdc41b290b06e47c63bfb2f"
+    }
+  },
+  "commands": [
+    "make setup",
+    "make reproduce"
+  ],
+  "wall_clock_seconds": 475.2645157480001,
+  "cloud_execution": "NONE - no Databricks/Azure resources were used or contacted"
+}

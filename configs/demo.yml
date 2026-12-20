@@ -1,0 +1,3 @@
+profile: demo
+dataset: {n_stores: 10, n_products: 100}
+paths: {reports_dir: reports}

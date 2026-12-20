@@ -1,0 +1,5 @@
+check,observed,threshold,status,detail
+pipeline_failures,1,== 0 unexpected,ALERT,bronze:batch_900_bad_schema
+data_freshness_days,0,<= 2,OK,"latest batch date 2016-05-22, latest event 2016-05-22"
+missing_predictions,0,== 0,OK,scored 6300 of 6300 expected for origin 2016-05-22
+prediction_key_uniqueness,0,== 0,OK,

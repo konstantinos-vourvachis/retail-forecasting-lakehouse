@@ -1,0 +1,74 @@
+run_id,layer,target,sources,source_versions,target_version,rows_written
+exp_20261220T141200_c38556,gold,gold.training_labels,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.inventory_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.training_labels,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.inventory_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.training_labels,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,gold,gold.inventory_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,gold,gold.inventory_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.training_labels,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.features_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.features_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,gold,gold.features_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.features_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.daily_sales,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.price_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.promo_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 1, ""silver.inventory_snapshots"": 1, ""silver.prices"": 1, ""silver.promotions"": 1}",1,0
+exp_20261220T141200_c38556,gold,gold.daily_sales,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.price_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.daily_sales,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.price_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,gold,gold.price_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.daily_sales,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,gold,gold.promo_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",2,0
+exp_20261220T141200_c38556,gold,gold.promo_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 0, ""silver.inventory_snapshots"": 0, ""silver.prices"": 0, ""silver.promotions"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.promo_daily,"silver.sales_transactions,silver.inventory_snapshots,silver.prices,silver.promotions","{""silver.sales_transactions"": 2, ""silver.inventory_snapshots"": 2, ""silver.prices"": 2, ""silver.promotions"": 2}",3,0
+exp_20261220T141200_c38556,silver,silver.sales_transactions,"bronze.sales_transactions,silver.stores,silver.products,silver.prices","{""bronze.sales_transactions"": 1, ""silver.stores"": 0, ""silver.products"": 0, ""silver.prices"": 1}",1,6841
+exp_20261220T141200_c38556,silver,silver.sales_transactions,"bronze.sales_transactions,silver.stores,silver.products,silver.prices","{""bronze.sales_transactions"": 2, ""silver.stores"": 0, ""silver.products"": 0, ""silver.prices"": 2}",2,7272
+exp_20261220T141200_c38556,silver,silver.sales_transactions,"bronze.sales_transactions,silver.stores,silver.products,silver.prices","{""bronze.sales_transactions"": 0, ""silver.stores"": 0, ""silver.products"": 0, ""silver.prices"": 0}",0,110040
+exp_20261220T141200_c38556,silver,silver.sales_transactions,"bronze.sales_transactions,silver.stores,silver.products,silver.prices","{""bronze.sales_transactions"": 0, ""silver.stores"": 0, ""silver.products"": 0, ""silver.prices"": 0}",0,0
+exp_20261220T141200_c38556,gold,gold.predictions,"gold.features_daily,mlflow:retail_demand_forecaster@v2","{""gold.features_daily"": 3, ""mlflow:retail_demand_forecaster@v2"": 2}",3,7000
+exp_20261220T141200_c38556,gold,gold.predictions,"gold.features_daily,mlflow:retail_demand_forecaster@v1","{""gold.features_daily"": 0, ""mlflow:retail_demand_forecaster@v1"": 1}",0,7000
+exp_20261220T141200_c38556,gold,gold.predictions,"gold.features_daily,mlflow:retail_demand_forecaster@v1","{""gold.features_daily"": 0, ""mlflow:retail_demand_forecaster@v1"": 1}",1,7000
+exp_20261220T141200_c38556,gold,gold.predictions,"gold.features_daily,mlflow:retail_demand_forecaster@v2","{""gold.features_daily"": 3, ""mlflow:retail_demand_forecaster@v2"": 2}",4,7000
+exp_20261220T141200_c38556,gold,gold.predictions,"gold.features_daily,mlflow:retail_demand_forecaster@v1","{""gold.features_daily"": 1, ""mlflow:retail_demand_forecaster@v1"": 1}",2,7000
+exp_20261220T141200_c38556,bronze,bronze.inventory_snapshots,batch_001/inventory_snapshots.csv,"{""batch_001/inventory_snapshots.csv"": null}",0,180000
+exp_20261220T141200_c38556,bronze,bronze.inventory_snapshots,batch_001/inventory_snapshots.csv,"{""batch_001/inventory_snapshots.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.inventory_snapshots,batch_003/inventory_snapshots.csv,"{""batch_003/inventory_snapshots.csv"": null}",2,10000
+exp_20261220T141200_c38556,bronze,bronze.inventory_snapshots,batch_002/inventory_snapshots.csv,"{""batch_002/inventory_snapshots.csv"": null}",1,10000
+exp_20261220T141200_c38556,bronze,bronze.sales_transactions,batch_001/sales_transactions.csv,"{""batch_001/sales_transactions.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.sales_transactions,batch_002/sales_transactions.csv,"{""batch_002/sales_transactions.csv"": null}",1,7034
+exp_20261220T141200_c38556,bronze,bronze.sales_transactions,batch_003/sales_transactions.csv,"{""batch_003/sales_transactions.csv"": null}",2,7893
+exp_20261220T141200_c38556,bronze,bronze.sales_transactions,batch_001/sales_transactions.csv,"{""batch_001/sales_transactions.csv"": null}",0,113737
+exp_20261220T141200_c38556,silver,silver.inventory_snapshots,bronze.inventory_snapshots,"{""bronze.inventory_snapshots"": 0}",0,180000
+exp_20261220T141200_c38556,silver,silver.inventory_snapshots,bronze.inventory_snapshots,"{""bronze.inventory_snapshots"": 1}",1,10000
+exp_20261220T141200_c38556,silver,silver.inventory_snapshots,bronze.inventory_snapshots,"{""bronze.inventory_snapshots"": 2}",2,10000
+exp_20261220T141200_c38556,silver,silver.inventory_snapshots,bronze.inventory_snapshots,"{""bronze.inventory_snapshots"": 0}",0,0
+exp_20261220T141200_c38556,bronze,bronze.promotions,batch_002/promotions.csv,"{""batch_002/promotions.csv"": null}",1,11
+exp_20261220T141200_c38556,bronze,bronze.promotions,batch_001/promotions.csv,"{""batch_001/promotions.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.promotions,batch_001/promotions.csv,"{""batch_001/promotions.csv"": null}",0,133
+exp_20261220T141200_c38556,bronze,bronze.promotions,batch_003/promotions.csv,"{""batch_003/promotions.csv"": null}",2,2
+exp_20261220T141200_c38556,bronze,bronze.products,batch_001/products.csv,"{""batch_001/products.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.products,batch_001/products.csv,"{""batch_001/products.csv"": null}",0,100
+exp_20261220T141200_c38556,bronze,bronze.calendar,batch_001/calendar.csv,"{""batch_001/calendar.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.calendar,batch_001/calendar.csv,"{""batch_001/calendar.csv"": null}",0,214
+exp_20261220T141200_c38556,bronze,bronze.prices,batch_001/prices.csv,"{""batch_001/prices.csv"": null}",0,26000
+exp_20261220T141200_c38556,bronze,bronze.prices,batch_003/prices.csv,"{""batch_003/prices.csv"": null}",2,3000
+exp_20261220T141200_c38556,bronze,bronze.stores,batch_001/stores.csv,"{""batch_001/stores.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.prices,batch_001/prices.csv,"{""batch_001/prices.csv"": null}",0,0
+exp_20261220T141200_c38556,bronze,bronze.prices,batch_002/prices.csv,"{""batch_002/prices.csv"": null}",1,2000
+exp_20261220T141200_c38556,bronze,bronze.stores,batch_001/stores.csv,"{""batch_001/stores.csv"": null}",0,10
+exp_20261220T141200_c38556,silver,silver.promotions,bronze.promotions,"{""bronze.promotions"": 1}",1,11
+exp_20261220T141200_c38556,silver,silver.promotions,bronze.promotions,"{""bronze.promotions"": 2}",2,2
+exp_20261220T141200_c38556,silver,silver.promotions,bronze.promotions,"{""bronze.promotions"": 0}",0,0
+exp_20261220T141200_c38556,silver,silver.promotions,bronze.promotions,"{""bronze.promotions"": 0}",0,133
+exp_20261220T141200_c38556,silver,silver.calendar,bronze.calendar,"{""bronze.calendar"": 0}",0,0
+exp_20261220T141200_c38556,silver,silver.products,bronze.products,"{""bronze.products"": 0}",0,100
+exp_20261220T141200_c38556,silver,silver.calendar,bronze.calendar,"{""bronze.calendar"": 0}",0,214
+exp_20261220T141200_c38556,silver,silver.products,bronze.products,"{""bronze.products"": 0}",0,0
+exp_20261220T141200_c38556,silver,silver.prices,bronze.prices,"{""bronze.prices"": 2}",2,3000
+exp_20261220T141200_c38556,silver,silver.prices,bronze.prices,"{""bronze.prices"": 0}",0,0
+exp_20261220T141200_c38556,silver,silver.prices,bronze.prices,"{""bronze.prices"": 1}",1,2000
+exp_20261220T141200_c38556,silver,silver.prices,bronze.prices,"{""bronze.prices"": 0}",0,26000
+exp_20261220T141200_c38556,silver,silver.stores,bronze.stores,"{""bronze.stores"": 0}",0,0
+exp_20261220T141200_c38556,silver,silver.stores,bronze.stores,"{""bronze.stores"": 0}",0,10

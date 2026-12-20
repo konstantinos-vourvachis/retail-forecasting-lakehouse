@@ -1,0 +1,10 @@
+# Databricks DEV (UNTESTED in this repo - see README "Cloud verification status").
+profile: dev
+storage: {mode: unity_catalog, catalog: retail_dev}
+spark: {master: "databricks"}
+paths:
+  raw_root: /Volumes/retail_dev/landing/raw
+  lakehouse_root: unused
+  mlflow_root: unused
+  reports_dir: /Volumes/retail_dev/ops/reports
+mlflow: {experiment: /Shared/retail-demand-forecasting-dev}
